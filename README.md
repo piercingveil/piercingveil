@@ -34,7 +34,6 @@
 ʚ<img width="20" height="20" alt="tumblr_6d9077c7bed57c7df6b5bba6b8cd4d2e_b51b5b61_75" src="https://github.com/user-attachments/assets/7fee025c-f5a9-45c2-b1f9-229a01723144" /><img width="300" height="33" alt="tumblr_59ec3b698eef0c3f10cf17722b0a8675_91437d59_250" src="https://github.com/user-attachments/assets/9d23fc34-2772-44a5-ae1c-59424f129714" /><img width="300" height="33" alt="tumblr_59ec3b698eef0c3f10cf17722b0a8675_91437d59_250" src="https://github.com/user-attachments/assets/9d23fc34-2772-44a5-ae1c-59424f129714" /><img width="20" height="20" alt="tumblr_bad37951ef5d2e778ad7ceb5975c375c_aba2c758_75" src="https://github.com/user-attachments/assets/8a59e480-6e1e-4989-8ee7-1f8fc7bd7638" />ㅤ
 
 
-
-
-
 <img width="1000" height="209" alt="image" src="https://github.com/user-attachments/assets/9fa2bc81-de87-4453-83bb-878c4e65aa32" />
+
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Luxurious+Roman&size=23&pause=700&color=ffffff&center=true&vCenter=true&width=465&lines=%22Moon,+tell+me+if+I+could...%22;%22Send+up+my+heart+to+you%3F%22;%22So+when+I+die+which+I+must+do...%22;%22Could+it+shine+down+here+with+you%3F%22;%22Cause+my+love+is+mine+all+mine%22;%22My+love,+mine+mine+mine%22" alt="Typing SVG" /></a>
