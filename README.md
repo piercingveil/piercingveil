@@ -10,6 +10,10 @@
 <img width="51" height="30" alt="image" src="https://github.com/user-attachments/assets/d9a0d934-7e7d-4b47-ac8b-c6ab51fad9c9" />![](https://komarev.com/ghpvc/?username=h3venly4&label=††༙&color=000000&style=plastic)
 <img width="53" height="30" alt="image" src="https://github.com/user-attachments/assets/e48f6d6e-995d-44db-b536-9f524f2bddd0" />
 
+[<img width="150" height="68" alt="image" src="https://github.com/user-attachments/assets/4ce90918-5ed8-41d7-ab98-43dcb0210b7d" />](https://xxzu.atabook.org/)ㅤ[<img width="135" height="68" alt="image" src="https://github.com/user-attachments/assets/a89db453-8a81-4834-a9d2-d87e02c9b515" />](https://mooneyed.straw.page/)ㅤ[<img width="110" height="68" alt="image" src="https://github.com/user-attachments/assets/d603de7b-1efb-417d-9fe2-f7d302412004" />](https://ruikamishirozu.carrd.co/)ㅤ[<img width="145" height="65" alt="image" src="https://github.com/user-attachments/assets/4ef026b7-c442-4850-8159-e820e4fa3a7c" />](https://en.pronouns.page/@zuuu)
+
+
+
 
 
 <img width="1000" height="209" alt="image" src="https://github.com/user-attachments/assets/9fa2bc81-de87-4453-83bb-878c4e65aa32" />
