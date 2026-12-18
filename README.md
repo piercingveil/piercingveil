@@ -1,13 +1,21 @@
+
 <div align=center>
+  
 <img width="160" height="22" alt="tumblr_8ab965d3c8d77b8a06a95d77e8b61e54_eedf9666_250" src="https://github.com/user-attachments/assets/e6b0b026-90b2-46f3-9dc7-e3e35747186c" /><img width="160" height="22" alt="tumblr_8ab965d3c8d77b8a06a95d77e8b61e54_eedf9666_250" src="https://github.com/user-attachments/assets/e6b0b026-90b2-46f3-9dc7-e3e35747186c" /><img width="160" height="22" alt="tumblr_8ab965d3c8d77b8a06a95d77e8b61e54_eedf9666_250" src="https://github.com/user-attachments/assets/e6b0b026-90b2-46f3-9dc7-e3e35747186c" /><img width="160" height="22" alt="tumblr_8ab965d3c8d77b8a06a95d77e8b61e54_eedf9666_250" src="https://github.com/user-attachments/assets/e6b0b026-90b2-46f3-9dc7-e3e35747186c" />
   
-ᶦ'ˡˡ ᶦᵐᵃᵍᶦⁿᵉ ʷᵉ ᶠᵉˡˡ ᶦⁿ ˡᵒᵛᵉ  <img width="51" height="28" alt="image" src="https://github.com/user-attachments/assets/d9a0d934-7e7d-4b47-ac8b-c6ab51fad9c9" />![](https://komarev.com/ghpvc/?username=h3venly4&label=††༙&color=000000&style=plastic)
-<img width="50" height="28" alt="image" src="https://github.com/user-attachments/assets/e48f6d6e-995d-44db-b536-9f524f2bddd0" />ᴵ'ˡˡ ⁿᵃᵖ ᵘⁿᵈᵉʳ ᵐᵒᵒⁿˡᶦᵗ ˢᵏᶦᵉˢ ʷᶦᵗʰ ʸᵒᵘ
+
+
+ᶦ'ˡˡ ᶦᵐᵃᵍᶦⁿᵉ ʷᵉ ᶠᵉˡˡ ᶦⁿ ˡᵒᵛᵉ  <img width="51" height="28" alt="image" src="https://github.com/user-attachments/assets/d9a0d934-7e7d-4b47-ac8b-c6ab51fad9c9" />![](https://komarev.com/ghpvc/?username=h3venly4&label=††༙&color=000000&style=plastic) <img width="50" height="28" alt="image" src="https://github.com/user-attachments/assets/e48f6d6e-995d-44db-b536-9f524f2bddd0" />ᴵ'ˡˡ ⁿᵃᵖ ᵘⁿᵈᵉʳ ᵐᵒᵒⁿˡᶦᵗ ˢᵏᶦᵉˢ ʷᶦᵗʰ ʸᵒᵘ
+
+
   
 <img width="1000" height="206" alt="image" src="https://github.com/user-attachments/assets/216ad786-38df-4b0d-ae75-8bd345e66d63" />
+
+<img width="20" height="20" alt="tumblr_b0b51456284cb0e87d20261ce0ff18c2_5ce0cfeb_75" src="https://github.com/user-attachments/assets/68a4d0a1-81e4-4050-a94b-31ea381162a1" />
+<div align=center>
   
-<img width="20" height="20" alt="tumblr_ee096adda5334d9c5c6d339ef816c931_c670e9a9_75" src="https://github.com/user-attachments/assets/80d495d6-8c52-4c84-8225-60163d7229a9" />ㅤ
- ㅤʳᵉᵃᵈ ㅤˢᵖ⁺ᶜᵃʳʳᵈ ᶠᵒʳ ㅤᵒᵖᵗᶦᵒⁿᵃˡ ㅤᶦⁿᶠᵒㅤㅤ𓏵‧ㅤ₊˚┊ㅤ<img width="20" height="20" alt="tumblr_91dca392f405464ad3d97e01a3f455b7_5fc997c8_75" src="https://github.com/user-attachments/assets/258f96c8-7ac0-4949-bf0e-934a1782eb9a" />ㅤ
+<img width="21" height="9" alt="tumblr_8c8afbd643aa7f9e8557604e3b70edf4_c965467f_75" src="https://github.com/user-attachments/assets/114f548f-71c8-4668-a274-0bdd694c3d8a" /><img width="20" height="20" alt="tumblr_ee096adda5334d9c5c6d339ef816c931_c670e9a9_75" src="https://github.com/user-attachments/assets/80d495d6-8c52-4c84-8225-60163d7229a9" />ㅤ
+ ʳᵉᵃᵈ ˢᵖ ⁺ᶜᵃʳʳᵈ ᶠᵒʳ ㅤᵒᵖᵗᶦᵒⁿᵃˡ ㅤᶦⁿᶠᵒㅤㅤ𓏵‧ㅤ₊˚┊ㅤ<img width="20" height="20" alt="tumblr_91dca392f405464ad3d97e01a3f455b7_5fc997c8_75" src="https://github.com/user-attachments/assets/258f96c8-7ac0-4949-bf0e-934a1782eb9a" />ㅤ
 ᵈᵃʳᵏ ᵐᵒᵈᵉ ᵖᶜ ⁴ ᵇᵉˢᵗ ㅤㅤᵛᶦᵉʷᶦⁿᵍ ㅤ<img width="20" height="20" alt="tumblr_0601c0c28585b80c8719e35ae48f1b87_35cc6bbf_75" src="https://github.com/user-attachments/assets/9880f43b-29a9-4b79-b38e-71059cdde80d" />
  ˢᶦᵍⁿ ᵃᵗᵃ ᵗᵒ ㅤᵇᵐᶠㅤ!! ݁ᛪ༙ㅤ<img width="20" height="20" alt="tumblr_1ab2f84b41235dc5d22608c1288ea46f_34789cd6_75" src="https://github.com/user-attachments/assets/8935afb4-2771-46c4-97df-cd301b3df597" />
 
