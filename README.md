@@ -59,3 +59,5 @@
 [ᵐᵉ](https://github.com/pt-hall-of-media/pt-hall-of-media) [ᵍʰ](https://github.com/pt-players) [ᵈᵘᵒ](https://github.com/pt-friendships) [ʸᵘᵐᵉ](https://github.com/ponytown-yumes) [ᵍʰ](https://github.com/pt-fashion)
 
 </details>
+
+<img width="780" height="295" alt="image" src="https://github.com/user-attachments/assets/30bfc1a5-8d6c-4b02-9570-9e437c3aaaa9" />
