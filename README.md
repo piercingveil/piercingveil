@@ -38,11 +38,15 @@
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Luxurious+Roman&size=23&pause=700&color=ffffff&center=true&vCenter=true&width=465&lines=%22Moon,+tell+me+if+I+could...%22;%22Send+up+my+heart+to+you%3F%22;%22So+when+I+die+which+I+must+do...%22;%22Could+it+shine+down+here+with+you%3F%22;%22Cause+my+love+is+mine+all+mine%22;%22My+love,+mine+mine+mine%22" alt="Typing SVG" /></a>
 
+<img width="160" height="22" alt="tumblr_8ab965d3c8d77b8a06a95d77e8b61e54_eedf9666_250" src="https://github.com/user-attachments/assets/e6b0b026-90b2-46f3-9dc7-e3e35747186c" /><img width="160" height="22" alt="tumblr_8ab965d3c8d77b8a06a95d77e8b61e54_eedf9666_250" src="https://github.com/user-attachments/assets/e6b0b026-90b2-46f3-9dc7-e3e35747186c" /><img width="160" height="22" alt="tumblr_8ab965d3c8d77b8a06a95d77e8b61e54_eedf9666_250" src="https://github.com/user-attachments/assets/e6b0b026-90b2-46f3-9dc7-e3e35747186c" /><img width="160" height="22" alt="tumblr_8ab965d3c8d77b8a06a95d77e8b61e54_eedf9666_250" src="https://github.com/user-attachments/assets/e6b0b026-90b2-46f3-9dc7-e3e35747186c" />
+  
+
 <img width="20" height="20" alt="tumblr_0018ac2053c69abb00c067f033f75593_bb8b64a2_75" src="https://github.com/user-attachments/assets/f6157b91-c284-4cdc-bcc4-b91f462d13d9" />
-˖ㅤㅤ۫ㅤㅤ ꕮ ㅤ۫ㅤ # 1/09/26 ˖ㅤㅤ۫ᘞ ˚ ۪:<img width="20" height="20" alt="tumblr_059b464593884098efefea01f2f7da15_2a50d383_75" src="https://github.com/user-attachments/assets/ddbcb153-a04e-45e2-b39c-3c268c9d5efe" />
+˖ㅤㅤ۫ㅤㅤ ꕮ ㅤ۫ㅤ # 1/09/26 ˖ㅤㅤ۫ᘞ < ᵏ ⁺ ᶻ 3 ˚ ۪:<img width="20" height="20" alt="tumblr_059b464593884098efefea01f2f7da15_2a50d383_75" src="https://github.com/user-attachments/assets/ddbcb153-a04e-45e2-b39c-3c268c9d5efe" />
 
 
-<img width="494" height="52" alt="image" src="https://github.com/user-attachments/assets/d678a33b-690b-49b5-9db9-4b11e892d8bc" />
+
+
 
 
 
