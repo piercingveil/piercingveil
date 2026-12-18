@@ -60,4 +60,6 @@
 
 </details>
 
-<img width="780" height="295" alt="image" src="https://github.com/user-attachments/assets/30bfc1a5-8d6c-4b02-9570-9e437c3aaaa9" />
+<img width="680" height="255" alt="image" src="https://github.com/user-attachments/assets/30bfc1a5-8d6c-4b02-9570-9e437c3aaaa9" />
+
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Luxurious+Roman&size=19&pause=600&color=ffffff&width=435&lines=%22Tell+me,+tell+me+you+love+me%22;%22Come+back,+come+back+to+haunt+me%22;%22Won't+you,+won't+you+let+me+be+myself%22" alt="Typing SVG" /></a>
