@@ -1,7 +1,7 @@
 <div align=center>
   
 ᶦ'ˡˡ ᶦᵐᵃᵍᶦⁿᵉ ʷᵉ ᶠᵉˡˡ ᶦⁿ ˡᵒᵛᵉ  <img width="51" height="28" alt="image" src="https://github.com/user-attachments/assets/d9a0d934-7e7d-4b47-ac8b-c6ab51fad9c9" />![](https://komarev.com/ghpvc/?username=h3venly4&label=††༙&color=000000&style=plastic)
-<img width="50" height="28" alt="image" src="https://github.com/user-attachments/assets/e48f6d6e-995d-44db-b536-9f524f2bddd0" />ᴵ'ˡˡ ⁿᵃᵖ ᵘⁿᵈᵉʳ ᵐᵒᵒⁿˡᶦᵍʰᵗ ˢᵏᶦᵉˢ ʷᶦᵗʰ ᵘ
+<img width="50" height="28" alt="image" src="https://github.com/user-attachments/assets/e48f6d6e-995d-44db-b536-9f524f2bddd0" />ᴵ'ˡˡ ⁿᵃᵖ ᵘⁿᵈᵉʳ ᵐᵒᵒⁿˡᶦᵗ ˢᵏᶦᵉˢ ʷᶦᵗʰ ʸᵒᵘ
   
 <img width="1000" height="206" alt="image" src="https://github.com/user-attachments/assets/216ad786-38df-4b0d-ae75-8bd345e66d63" />
   
