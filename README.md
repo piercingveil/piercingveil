@@ -26,7 +26,8 @@
 
 <div align=center>
   
-
+ ˚🐟︎ ㅤˡᵉⁿ'ˢ ᵐʸ ᶜᵃᵗㅤ<img width="20" height="20" alt="tumblr_19d925a90f01e93d2e8fac1e15802a2b_d8df2c64_75" src="https://github.com/user-attachments/assets/fdf2930f-11e9-43fd-8c21-7899620c6205" />
+　　.ㅤ ݁₊ㅤ ⊹  　　　 ⋆. ㅤ࿔﹒﹒﹒  . ˚　 ⋆. ﹒﹒﹒  ⋆｡˚　. ݁₊ ݁₊ㅤㅤ⊹ㅤ ࿐ㅤ﹒٠࣪⭑ᶻ 𝘇 𐰁
 
 ‎𖹭ㅤ[<img width="150" height="68" alt="image" src="https://github.com/user-attachments/assets/4ce90918-5ed8-41d7-ab98-43dcb0210b7d" />](https://xxzu.atabook.org/)ㅤ‎𖹭ㅤ[<img width="135" height="68" alt="image" src="https://github.com/user-attachments/assets/a89db453-8a81-4834-a9d2-d87e02c9b515" />](https://mooneyed.straw.page/)ㅤ‎𖹭ㅤ[<img width="110" height="68" alt="image" src="https://github.com/user-attachments/assets/d603de7b-1efb-417d-9fe2-f7d302412004" />](https://ruikamishirozu.carrd.co/)ㅤ‎𖹭ㅤ[<img width="145" height="65" alt="image" src="https://github.com/user-attachments/assets/4ef026b7-c442-4850-8159-e820e4fa3a7c" />](https://en.pronouns.page/@zuuu)‎ㅤ𖹭
 
