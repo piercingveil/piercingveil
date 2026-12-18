@@ -1,11 +1,14 @@
 <div align=center>
 <img width="1000" height="206" alt="image" src="https://github.com/user-attachments/assets/216ad786-38df-4b0d-ae75-8bd345e66d63" />
+  
+<img width="20" height="20" alt="tumblr_ee096adda5334d9c5c6d339ef816c931_c670e9a9_75" src="https://github.com/user-attachments/assets/80d495d6-8c52-4c84-8225-60163d7229a9" />
+༝༚༝༚⌖ ʳᵉᵃᵈ ˢᵖ ⁺ ᶜᵃʳʳᵈ ᶠᵒʳ ᵒᵖᵗᶦᵒⁿᵃˡ ᶦⁿᶠᵒ𓏵‧₊˚┊<img width="20" height="20" alt="tumblr_91dca392f405464ad3d97e01a3f455b7_5fc997c8_75" src="https://github.com/user-attachments/assets/258f96c8-7ac0-4949-bf0e-934a1782eb9a" />
+ᵈᵃʳᵏ ᵐᵒᵈᵉ ᵖᶜ ⁴ ᵇᵉˢᵗ ᵛᶦᵉʷᶦⁿᵍ <img width="20" height="20" alt="tumblr_0601c0c28585b80c8719e35ae48f1b87_35cc6bbf_75" src="https://github.com/user-attachments/assets/9880f43b-29a9-4b79-b38e-71059cdde80d" />
+ ˢᶦᵍⁿ ᵃᵗᵃ ᵗᵒ ᵇᵐᶠ!! ݁ᛪ༙<img width="20" height="20" alt="tumblr_1ab2f84b41235dc5d22608c1288ea46f_34789cd6_75" src="https://github.com/user-attachments/assets/8935afb4-2771-46c4-97df-cd301b3df597" />
 
-ʳᵉᵃᵈ ˢᵖ ⁺ ᶜᵃʳʳᵈ ᶠᵒʳ ᵒᵖᵗᶦᵒⁿᵃˡ ᶦⁿᶠᵒ𓏵‧₊˚┊<img width="20" height="20" alt="tumblr_91dca392f405464ad3d97e01a3f455b7_5fc997c8_75" src="https://github.com/user-attachments/assets/258f96c8-7ac0-4949-bf0e-934a1782eb9a" />
-ᵈᵃʳᵏ ᵐᵒᵈᵉ ᵖᶜ ⁴ ᵇᵉˢᵗ ᵛᶦᵉʷᶦⁿᵍ <img width="20" height="20" alt="tumblr_3b3d19ddec49bd503cd54638402ac947_5e1ca5a9_75" src="https://github.com/user-attachments/assets/9d78d72c-9faa-43b2-a084-68059451782d" /> ˢᶦᵍⁿ ᵃᵗᵃ ᵗᵒ ᵇᵐᶠ 
 
-<img width="51" height="30" alt="image" src="https://github.com/user-attachments/assets/d9a0d934-7e7d-4b47-ac8b-c6ab51fad9c9" />![](https://komarev.com/ghpvc/?username=h3venly4&label=††༙&color=000000&style=plastic)
-<img width="53" height="30" alt="image" src="https://github.com/user-attachments/assets/e48f6d6e-995d-44db-b536-9f524f2bddd0" />
+<img width="51" height="28" alt="image" src="https://github.com/user-attachments/assets/d9a0d934-7e7d-4b47-ac8b-c6ab51fad9c9" />![](https://komarev.com/ghpvc/?username=h3venly4&label=††༙&color=000000&style=plastic)
+<img width="50" height="28" alt="image" src="https://github.com/user-attachments/assets/e48f6d6e-995d-44db-b536-9f524f2bddd0" />
 
 <img width="564" height="345" alt="image" src="https://github.com/user-attachments/assets/7e657764-a8a6-41cb-87d7-94f90a4da538" /><img width="219" height="325" alt="image" src="https://github.com/user-attachments/assets/b4c815fb-4927-4fcc-94b9-7057bd5221ed" />
 
