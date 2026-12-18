@@ -1,6 +1,9 @@
+<div align=center>
 <img width="1000" height="206" alt="image" src="https://github.com/user-attachments/assets/216ad786-38df-4b0d-ae75-8bd345e66d63" />
 
-ᵈᵃʳᵏ ᵐᵒᵈᵉ ᵖᶜ ⁴ ᵇᵉˢᵗ ᵛᶦᵉʷᶦⁿᵍ WIP OK😿
+ᵈᵃʳᵏ ᵐᵒᵈᵉ ᵖᶜ ⁴ ᵇᵉˢᵗ ᵛᶦᵉʷᶦⁿᵍ WIP😿
+
+
 
 <img width="564" height="345" alt="image" src="https://github.com/user-attachments/assets/7e657764-a8a6-41cb-87d7-94f90a4da538" /><img width="219" height="325" alt="image" src="https://github.com/user-attachments/assets/b4c815fb-4927-4fcc-94b9-7057bd5221ed" />
 
@@ -10,6 +13,8 @@
 <img width="53" height="30" alt="image" src="https://github.com/user-attachments/assets/e48f6d6e-995d-44db-b536-9f524f2bddd0" />
 
 [<img width="150" height="68" alt="image" src="https://github.com/user-attachments/assets/4ce90918-5ed8-41d7-ab98-43dcb0210b7d" />](https://xxzu.atabook.org/)ㅤ[<img width="135" height="68" alt="image" src="https://github.com/user-attachments/assets/a89db453-8a81-4834-a9d2-d87e02c9b515" />](https://mooneyed.straw.page/)ㅤ[<img width="110" height="68" alt="image" src="https://github.com/user-attachments/assets/d603de7b-1efb-417d-9fe2-f7d302412004" />](https://ruikamishirozu.carrd.co/)ㅤ[<img width="145" height="65" alt="image" src="https://github.com/user-attachments/assets/4ef026b7-c442-4850-8159-e820e4fa3a7c" />](https://en.pronouns.page/@zuuu)
+
+<img width="340" height="33" alt="tumblr_59ec3b698eef0c3f10cf17722b0a8675_91437d59_250" src="https://github.com/user-attachments/assets/9d23fc34-2772-44a5-ae1c-59424f129714" /><img width="340" height="33" alt="tumblr_59ec3b698eef0c3f10cf17722b0a8675_91437d59_250" src="https://github.com/user-attachments/assets/9d23fc34-2772-44a5-ae1c-59424f129714" />
 
 
 
